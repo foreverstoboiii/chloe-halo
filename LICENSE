@@ -1,0 +1,45 @@
+chloé halo Software License Agreement
+Copyright (c) 2026 theforeversoul. All rights reserved.
+
+This license governs your use of official compiled releases of "chloé halo"
+(including Microsoft Store packages and portable Windows builds published in
+official GitHub Releases).
+
+1. Grant of Use
+   You are granted a free, non-exclusive, non-transferable license to download,
+   install, and run official unmodified builds of chloé halo for personal or
+   commercial desktop use on Windows 10 and Windows 11 devices you own or control.
+
+2. Proprietary Rights
+   The source code, user interface design, visual assets, icons, typography
+   layouts, brand names ("chloé halo", "chloé"), and documentation remain the
+   exclusive property of theforeversoul. No source code rights are granted.
+
+3. Restrictions
+   You may not:
+   - Redistribute, mirror, bundle, sell, or re-upload chloé halo packages to
+     third-party app stores, download portals, or commercial software suites
+     without written permission from theforeversoul.
+   - Modify, patch, repackage, decompile, disassemble, or reverse engineer the
+     software, except where strictly permitted by applicable law.
+   - Use the chloé halo name, logo, or visual identity to imply endorsement or
+     create derivative products.
+
+4. Third-Party Services (BYOK)
+   Optional AI features connect directly to user-configured endpoints (such as
+   Google Gemini, OpenAI, Anthropic Claude, or local Ollama) using credentials
+   supplied by you. Your use of those services is governed by their respective
+   terms and privacy policies.
+
+5. No Warranty
+   The software is provided "as is", without warranty of any kind, express or
+   implied, including but not limited to merchantability, fitness for a
+   particular purpose, or non-infringement.
+
+6. Liability
+   In no event shall theforeversoul be liable for any direct, indirect,
+   incidental, special, or consequential damages arising from the use or
+   inability to use the software.
+
+For inquiries or licensing requests, open a Discussion or contact the author
+through https://chloe-halo.vercel.app.
